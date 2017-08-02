@@ -7,5 +7,7 @@ Here's an example of work-in-progress logging:
 ```
 > putting in double brackets creates a new page. Use name in the title in case you need to differentiate from another intern's log with the same title.
 
+> Press the Edit button on the right to create your entries. And try not to erase what others have put :P
+
 ### Nikhil VJ
 * [[1.8.17 : log, bus stops UIDs]]
