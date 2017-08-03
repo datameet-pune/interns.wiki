@@ -13,8 +13,6 @@ Here's an example of work-in-progress logging:
 
 > Press the Edit button on the right to create your entries. And try not to erase what others have put :P
 
-### Nikhil VJ
-* [[1.8.17 : bus stops UIDs, Nikhil]]
+### [[Nikhil VJ]]
 
-### Intern X
-* ```[[dd.mm.yy : taskname, name ]] ```
+
