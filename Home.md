@@ -5,8 +5,9 @@ Here's an example of work-in-progress logging:
 // in the wiki home page
 ### [[Name of intern]]
 
-// in the intern's page
+// then, in the intern's page
 * [[2.8.17 : task/project, intern-name]]
+* 3.8.17 : another task, intern-name : <link to documentation already done somewhere else>
 ```
 
 > putting in double brackets creates a new page. Use name in the title in case you need to differentiate from another intern's log with the same title.
@@ -15,4 +16,4 @@ Here's an example of work-in-progress logging:
 
 ### [[Nikhil VJ]]
 
-
+### Insert your name here
