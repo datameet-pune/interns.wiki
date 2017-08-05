@@ -17,3 +17,7 @@ Here's an example of work-in-progress logging:
 ### [[Nikhil VJ]]
 
 ### Insert your name here
+
+## Links from main repo
+* [Wiki, Projects listing of datameet-pune](https://github.com/datameet-pune/datameet-pune.github.io/wiki)
+* [Tasks for Interns](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Tasks-for-Interns)
